@@ -1,0 +1,106 @@
+{
+    "RegistryPaths": [
+        {
+            "Path": "HKLM:\\SOFTWARE\\Policies",
+            "Description": "Group Policy instellingen",
+            "Category": "Policies"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies",
+            "Description": "Windows beleidsinstellingen",
+            "Category": "Policies"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion",
+            "Description": "Windows versie en configuratie",
+            "Category": "OS Configuration"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer",
+            "Description": "Explorer instellingen",
+            "Category": "OS Configuration"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+            "Description": "Geïnstalleerde software (64-bit)",
+            "Category": "Installed Software"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall",
+            "Description": "Geïnstalleerde software (32-bit)",
+            "Category": "Installed Software"
+        },
+        {
+            "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Services",
+            "Description": "Systeemservices",
+            "Category": "Services"
+        },
+        {
+            "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control",
+            "Description": "Systeembeheer configuratie",
+            "Category": "System Control"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+            "Description": "Programma's die starten bij opstarten (machine)",
+            "Category": "Startup"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+            "Description": "Eenmalige opstart-items (machine)",
+            "Category": "Startup"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows Defender",
+            "Description": "Windows Defender configuratie",
+            "Category": "Security"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Authentication",
+            "Description": "Authenticatie instellingen",
+            "Category": "Security"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Terminal Server Client",
+            "Description": "Remote Desktop Client instellingen",
+            "Category": "AVD Specific"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\TermService",
+            "Description": "Terminal Services configuratie",
+            "Category": "AVD Specific"
+        },
+        {
+            "Path": "HKLM:\\SYSTEM\\CurrentControlSet\\Control\\Terminal Server",
+            "Description": "Terminal Server systeemconfiguratie",
+            "Category": "AVD Specific"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\FSLogix",
+            "Description": "FSLogix Profile Container instellingen",
+            "Category": "AVD Specific"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Teams",
+            "Description": "Microsoft Teams configuratie",
+            "Category": "Applications"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\Office",
+            "Description": "Microsoft Office configuratie",
+            "Category": "Applications"
+        },
+        {
+            "Path": "HKLM:\\SOFTWARE\\Microsoft\\OneDrive",
+            "Description": "OneDrive configuratie",
+            "Category": "Applications"
+        }
+    ],
+    "MaxDepth": 5,
+    "ExcludePatterns": [
+        ".*\\\\Components$",
+        ".*\\\\Wow6432Node\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Uninstall\\\\KB[0-9]+$"
+    ],
+    "ExportFormats": ["HTML", "JSON"],
+    "DefaultOutputFolder": ".\\Output"
+}
